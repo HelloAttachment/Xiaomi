@@ -5,12 +5,12 @@
     "name": "Stone",
     "description": "石纹表盘，以深灰天然石纹为背景，搭配银白色立体数字，呈现简约而富有质感的视觉风格。上下分区的大数字时间清晰醒目，顶部环形图标显示电量，底部月相图标随日期自动变化。月相采用本地近似天文计算，无需联网，让腕间多一份月盈月亏的自然韵律。",
     "preview": [
-      "media/Stone_preview_01_front.webp",
-      "media/Stone_preview_02_detail.webp",
-      "media/Stone_preview_03_wrist.webp"
+      "media/Stone_preview_01_front_runtime_updated_moons_9_6s.gif",
+      "media/Stone_preview_03_wrist.webp",
+      "media/Stone_preview_02_detail.webp"
     ],
-    "icon": "media/Stone_cover_1x1.webp",
-    "cover": "media/Stone_hero_3x2.webp",
+    "icon": "media/Stone_icon_1x1.webp",
+    "cover": "media/Stone_hero_3x2_text_v3.webp",
     "author": [
       {
         "name": "jiubao",
@@ -18,7 +18,13 @@
       }
     ]
   },
-  "links": [],
+  "links": [
+    {
+      "title": "小红书",
+      "url": "https://xhslink.com/o/7gmXwuP01Yr",
+      "icon": "link"
+    }
+  ],
   "downloads": {
     "xmb11": {
       "version": "0.0.0",
@@ -31,5 +37,7 @@
       "versionCode": 0
     }
   },
-  "ext": {}
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
 }
