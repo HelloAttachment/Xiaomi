@@ -20,12 +20,22 @@
   },
   "links": [],
   "downloads": {
+    "xmb10": {
+      "version": "0.0.0",
+      "file_name": "downloads/20261210_Stone.face",
+      "versionCode": 0
+    },
+    "xmb10nfc": {
+      "version": "0.0.0",
+      "file_name": "downloads/20261210_Stone.face",
+      "versionCode": 0
+    },
     "xmb11": {
       "version": "0.0.0",
       "file_name": "downloads/20261210_Stone.face",
       "versionCode": 0
     },
-    "xmb10": {
+    "xmb11nfc": {
       "version": "0.0.0",
       "file_name": "downloads/20261210_Stone.face",
       "versionCode": 0
